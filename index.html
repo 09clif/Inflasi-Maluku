@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#082958">
+<meta name="description" content="Pantau indeks harga konsumen dan inflasi di Maluku, Maluku Tengah, Ambon, dan Tual.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Inflasi Maluku">
+<title>Dashboard Inflasi Provinsi Maluku</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="art"><img src="assets/jual-beli.webp" alt="Ilustrasi pembeli membayar pedagang sayur di pasar dengan latar Jembatan Merah Putih Ambon"></div>
+ <div class="wrap mast">
+  <img class="team" src="assets/tim.png" alt="Right Price for Right Policy">
+  <div><h1>Dashboard Inflasi <span>Provinsi Maluku</span></h1><p>Tim Statistik Harga <b>·</b><span> BPS Provinsi Maluku</span></p></div>
+ </div>
+</header>
+<div class="rail">
+ <div class="wrap railwrap">
+ <button class="square" id="allViews" aria-label="Semua menu" title="Semua menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+ <nav id="vw" class="menu" aria-label="Tampilan dashboard"></nav>
+ <button class="btn" id="install" hidden></button>
+ </div>
+</div>
+<main class="wrap">
+ <div id="notice" role="status" hidden></div>
+ <div id="app"><div class="card msg"><div class="spin"></div>Memuat data inflasi…</div></div>
+ <noscript>Aktifkan JavaScript untuk membuka dashboard.</noscript>
+</main>
+<footer class="wrap"><span id="source"></span><span id="footstatus" role="status"></span></footer>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+ <div class="head"><h2 id="dialogTitle"></h2><button id="close" aria-label="Tutup" class="square"></button></div>
+ <div id="bodyDialog"></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<script src="assets/chart.js"></script>
+<script src="assets/xlsx.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
